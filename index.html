@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arcane UI Concept</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="layout">
+      <section class="panel">
+        <p class="eyebrow">Sigil Interface</p>
+        <h1>Orbital Command Core</h1>
+        <p class="description">
+          Your sketch was transformed into an interactive sci-fi dashboard. Use the
+          controls to tune pulse intensity, orbital velocity, and visual energy.
+        </p>
+
+        <div class="controls">
+          <label>
+            <span>Glow</span>
+            <input type="range" id="glow" min="0" max="100" value="70" />
+          </label>
+          <label>
+            <span>Rotation</span>
+            <input type="range" id="speed" min="0" max="100" value="45" />
+          </label>
+          <label>
+            <span>Pulse</span>
+            <input type="range" id="pulse" min="0" max="100" value="60" />
+          </label>
+        </div>
+
+        <div class="chips">
+          <button class="chip active" data-mode="neon">Neon</button>
+          <button class="chip" data-mode="ember">Ember</button>
+          <button class="chip" data-mode="ice">Ice</button>
+        </div>
+      </section>
+
+      <section class="sigil-wrap" id="sigil-wrap">
+        <svg
+          id="sigil"
+          viewBox="0 0 600 600"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-label="Arcane geometric emblem"
+          role="img"
+        >
+          <g class="ring ring-outer">
+            <circle cx="300" cy="320" r="210" />
+            <circle cx="300" cy="320" r="155" />
+            <circle cx="300" cy="320" r="92" />
+          </g>
+
+          <g class="triangle-lines">
+            <polygon points="300,110 145,395 455,395" />
+            <polygon points="300,170 192,360 408,360" />
+          </g>
+
+          <g class="nodes nodes-main">
+            <circle cx="300" cy="95" r="55" />
+            <circle cx="145" cy="395" r="55" />
+            <circle cx="455" cy="395" r="55" />
+            <circle cx="300" cy="320" r="26" />
+          </g>
+
+          <g class="nodes nodes-small">
+            <circle cx="300" cy="160" r="18" />
+            <circle cx="224" cy="292" r="18" />
+            <circle cx="376" cy="292" r="18" />
+            <circle cx="300" cy="365" r="18" />
+
+            <circle cx="112" cy="395" r="13" />
+            <circle cx="178" cy="395" r="13" />
+            <circle cx="422" cy="395" r="13" />
+            <circle cx="488" cy="395" r="13" />
+
+            <circle cx="255" cy="70" r="12" />
+            <circle cx="300" cy="60" r="12" />
+            <circle cx="345" cy="70" r="12" />
+          </g>
+
+          <g class="ticks">
+            <circle cx="300" cy="110" r="8" />
+            <circle cx="398" cy="136" r="8" />
+            <circle cx="467" cy="210" r="8" />
+            <circle cx="488" cy="313" r="8" />
+            <circle cx="453" cy="410" r="8" />
+            <circle cx="374" cy="476" r="8" />
+            <circle cx="272" cy="490" r="8" />
+            <circle cx="178" cy="452" r="8" />
+            <circle cx="121" cy="366" r="8" />
+            <circle cx="116" cy="263" r="8" />
+            <circle cx="163" cy="173" r="8" />
+          </g>
+        </svg>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
